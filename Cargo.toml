@@ -1,0 +1,10 @@
+[package]
+name = "velum"
+version = "0.0.0"
+description = "A powerful UI library."
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/thi8v/velum"
+readme = "README.md"
+
+[dependencies]
