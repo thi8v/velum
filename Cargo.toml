@@ -1,10 +1,26 @@
-[package]
-name = "velum"
-version = "0.0.0"
-description = "A powerful UI library."
-edition = "2024"
+[workspace]
+resolver = "3"
+members = [
+  "crates/velum",
+  "crates/velum_core",
+  "crates/velum_wgpu",
+  "crates/velum_lace",
+  "crates/velum_assets",
+  "crates/velum_fluent",
+]
+
+[workspace.package]
+version = "0.1.0"
 license = "MIT"
+edition = "2024"
 repository = "https://github.com/thi8v/velum"
 readme = "README.md"
 
-[dependencies]
+[workspace.dependencies]
+velum_core = { path = "crates/velum_core" }
+velum_wgpu = { path = "crates/velum_wgpu" }
+velum_lace = { path = "crates/velum_lace" }
+velum_assets = { path = "crates/velum_assets" }
+velum_fluent = { path = "crates/velum_fluent" }
+
+# other dependencies

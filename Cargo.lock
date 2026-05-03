@@ -4,4 +4,31 @@ version = 4
 
 [[package]]
 name = "velum"
-version = "0.0.0"
+version = "0.1.0"
+dependencies = [
+ "velum_assets",
+ "velum_core",
+ "velum_fluent",
+ "velum_lace",
+ "velum_wgpu",
+]
+
+[[package]]
+name = "velum_assets"
+version = "0.1.0"
+
+[[package]]
+name = "velum_core"
+version = "0.1.0"
+
+[[package]]
+name = "velum_fluent"
+version = "0.1.0"
+
+[[package]]
+name = "velum_lace"
+version = "0.1.0"
+
+[[package]]
+name = "velum_wgpu"
+version = "0.1.0"

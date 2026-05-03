@@ -1,0 +1,9 @@
+[package]
+name = "velum_lace"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+repository.workspace = true
+readme.workspace = true
+
+[dependencies]
