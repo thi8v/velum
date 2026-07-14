@@ -1,12 +1,12 @@
 [workspace]
 resolver = "3"
 members = [
-  "crates/velum",
-  "crates/velum_core",
-  "crates/velum_wgpu",
-  "crates/velum_lace",
   "crates/velum_assets",
+  "crates/velum_entity",
+  "crates/velum_entity/macros",
   "crates/velum_fluent",
+  "crates/velum_lace",
+  "crates/velum_wgpu",
 ]
 
 [workspace.package]
@@ -17,10 +17,35 @@ repository = "https://github.com/thi8v/velum"
 readme = "README.md"
 
 [workspace.dependencies]
-velum_core = { path = "crates/velum_core" }
-velum_wgpu = { path = "crates/velum_wgpu" }
-velum_lace = { path = "crates/velum_lace" }
 velum_assets = { path = "crates/velum_assets" }
+velum_entity = { path = "crates/velum_entity" }
+velum_entity_macros = { path = "crates/velum_entity/macros" }
 velum_fluent = { path = "crates/velum_fluent" }
+velum_lace = { path = "crates/velum_lace" }
+velum_wgpu = { path = "crates/velum_wgpu" }
 
 # other dependencies
+
+[package]
+name = "velum"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+repository.workspace = true
+readme.workspace = true
+
+[features]
+default = ["entity", "wgpu", "lace", "assets", "fluent"]
+entity = ["dep:velum_entity", "dep:velum_entity_macros"]
+assets = ["dep:velum_assets"]
+fluent = ["dep:velum_fluent"]
+lace = ["dep:velum_lace"]
+wgpu = ["dep:velum_wgpu"]
+
+[dependencies]
+velum_assets = { workspace = true, optional = true }
+velum_entity = { workspace = true, optional = true }
+velum_entity_macros = { workspace = true, optional = true }
+velum_fluent = { workspace = true, optional = true }
+velum_lace = { workspace = true, optional = true }
+velum_wgpu = { workspace = true, optional = true }

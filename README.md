@@ -41,8 +41,8 @@ The architecture has several fundamental core choices:
 
 ## License
 
-Licensed under the MIT license, [LICENSE](LICENSE) or
-[http://opensource.org/licenses/MIT].
+Licensed under the MIT license, the `LICENSE` file or
+<http://opensource.org/licenses/MIT>.
 
 ## Contribution
 
